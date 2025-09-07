@@ -26,7 +26,7 @@ import java.util.regex.Pattern;
 public class BancoDAO {
     
     private final String usuario = "root";
-    private final String senha = "militaresgays";
+    private final String senha = "alalalalal";
     private final String database = "estoque";
     private final String host = "localhost";
     private final int porta = 3306;
