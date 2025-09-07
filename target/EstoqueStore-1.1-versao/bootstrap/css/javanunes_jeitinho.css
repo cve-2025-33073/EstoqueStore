@@ -1,0 +1,56 @@
+/*!
+ *O Jeito javaNunes de ser
+ */
+
+.avatar {
+  background-color: #aaa;
+  border-radius: 50%;
+  width: 64px;
+  height: 64px;
+  overflow: hidden;
+  position: relative;
+}
+
+.avatarzinho {
+  background-color: #aaa;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  overflow: hidden;
+  position: relative;
+}
+
+
+.avatar img {
+ position: absolute;
+ bottom: 0;
+ width: 100%;
+}
+
+.darkRun{
+    background-color: #000000;
+}
+
+.letrinhaDoJava{
+  font-family: "Lucida Console", "Courier New", monospace;
+  font-size: 17px;
+  color: #ffa037;
+}
+
+.tituloPequenasCoisas{
+    font-family: "Lucida Console", "Courier New", monospace;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.tamanhoFrameEnvio{
+     height: 11%;
+}
+
+.jogaEssaPorraPraDireita{
+    float:right;
+    margin-right: 2%;
+    height: 50px;
+    margin-top: 25px;
+}
